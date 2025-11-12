@@ -1,0 +1,9 @@
+﻿scan_window_sec: 60
+scan_unique_ports: 20
+
+dns_window_sec: 120
+dns_min_queries: 30
+dns_min_label_len: 20
+
+http_window_sec: 180
+http_fail_threshold: 5
